@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "label": "FAISS-PQ m=96 nbits=8",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.7505
+    },
+    {
+      "label": "FAISS-PQ m=192 nbits=8",
+      "avg_bits": 4.0,
+      "bytes_per_vec": 192,
+      "recall_at_k": 0.841
+    },
+    {
+      "label": "FAISS-PQ m=192 nbits=4",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.742
+    },
+    {
+      "label": "EigenVec-PQ match-2bit-v2 (8/16/72 m, 8/8/8 b)",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.6635
+    },
+    {
+      "label": "EigenVec-PQ heavy-head (16/16/72 m, 8/6/8 b)",
+      "avg_bits": 2.0833333333333335,
+      "bytes_per_vec": 100,
+      "recall_at_k": 0.7275
+    },
+    {
+      "label": "EigenVec-PQ default (8/16/36 m, 8/6/4 b)",
+      "avg_bits": 0.7916666666666666,
+      "bytes_per_vec": 38,
+      "recall_at_k": 0.6425
+    },
+    {
+      "label": "EigenVec scalar default (3/17/80)",
+      "avg_bits": 2.5260416666666665,
+      "bytes_per_vec": 122,
+      "recall_at_k": 0.786
+    }
+  ]
+}

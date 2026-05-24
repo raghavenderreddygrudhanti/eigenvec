@@ -1,0 +1,72 @@
+{
+  "k": 10,
+  "n_calib": 10000,
+  "n_db": 89800,
+  "n_q": 200,
+  "results": [
+    {
+      "label": "EigenVec uniform-4bit",
+      "avg_bits": 4.0,
+      "bytes_per_vec": 192,
+      "recall_at_k": 0.725,
+      "n_database": 89800,
+      "n_queries": 200
+    },
+    {
+      "label": "EigenVec uniform-2bit",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.625,
+      "n_database": 89800,
+      "n_queries": 200
+    },
+    {
+      "label": "EigenVec default (3/17/80)",
+      "avg_bits": 2.5260416666666665,
+      "bytes_per_vec": 122,
+      "recall_at_k": 0.786,
+      "n_database": 89800,
+      "n_queries": 200
+    },
+    {
+      "label": "EigenVec aggressive (1/9/90)",
+      "avg_bits": 2.2447916666666665,
+      "bytes_per_vec": 108,
+      "recall_at_k": 0.7255,
+      "n_database": 89800,
+      "n_queries": 200
+    },
+    {
+      "label": "EigenVec concentrated (10/20/70)",
+      "avg_bits": 2.9947916666666665,
+      "bytes_per_vec": 144,
+      "recall_at_k": 0.8205,
+      "n_database": 89800,
+      "n_queries": 200
+    },
+    {
+      "label": "FAISS-PQ m=192 nbits=4",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.742
+    },
+    {
+      "label": "FAISS-PQ m=96 nbits=8",
+      "avg_bits": 2.0,
+      "bytes_per_vec": 96,
+      "recall_at_k": 0.7505
+    },
+    {
+      "label": "FAISS-PQ m=192 nbits=8",
+      "avg_bits": 4.0,
+      "bytes_per_vec": 192,
+      "recall_at_k": 0.841
+    },
+    {
+      "label": "FAISS-PQ m=96 nbits=4",
+      "avg_bits": 1.0,
+      "bytes_per_vec": 48,
+      "recall_at_k": 0.69
+    }
+  ]
+}
